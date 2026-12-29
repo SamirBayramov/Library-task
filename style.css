@@ -1,0 +1,48 @@
+/* 1. Ümumi qaydalar */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; color: #2B1D14; line-height: 1.6; }
+img { max-width: 100%; display: block; }
+.konteyner { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+/* 2. Yapışqan menyu */
+.ust { position: sticky; top: 0; z-index: 10; background: #2B1D14; color: white; }
+.ust-ic { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+.ust a { color: white; text-decoration: none; margin-left: 16px; }
+
+/* 3. Hero */
+.hero { position: relative; background: #F6EDE3; padding: 90px 0; }
+.duyme { display: inline-block; margin-top: 20px; padding: 12px 24px; background: #C8692B; color: white; border-radius: 6px; text-decoration: none; }
+.vaxt { position: absolute; right: 20px; bottom: 16px; background: white; padding: 6px 12px; border-radius: 20px; font-size: 14px; }
+
+/* 4. Bölmələr və kartlar */
+section { scroll-margin-top: 80px; }
+.bolme { padding: 56px 0; }
+.acig { background: #F6EDE3; }
+.kartlar { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; }
+.kart { position: relative; flex: 1; min-width: 200px; border: 1px solid #E5D9CC; border-radius: 10px; padding: 20px; }
+.nisan { position: absolute; top: -12px; right: 16px; background: #C8692B; color: white; font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 20px; }
+.teklif { margin-top: 24px; border-left: 4px solid #C8692B; background: #FFF8F0; padding: 16px 20px; }
+.iki-sutun { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; }
+.iki-sutun > div { flex: 1; min-width: 260px; }
+
+/* 5. Footer və yuxarı düyməsi */
+footer { background: #2B1D14; color: white; padding: 30px 0; }
+.yuxari { position: fixed; right: 24px; bottom: 24px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: #C8692B; color: white; border-radius: 50%; text-decoration: none; font-size: 24px; }
+
+/* 6. Rənglər */
+.ust { background: #1E1A3C; }
+.logo { color: #F3C14F; font-size: 24px; }
+.hero { background: #3B3080; color: white; }
+.hero h1 { font-size: 44px; line-height: 1.2; margin-bottom: 16px; }
+.hero img, .kart img { border-radius: 12px; margin-bottom: 0; }
+.kart img { margin-bottom: 16px; }
+.duyme { background: #F3C14F; color: #1E1A3C; font-weight: 700; }
+.vaxt { color: #1E1A3C; }
+h2 { color: #1E1A3C; font-size: 32px; }
+.kart { border-top: 6px solid #F3C14F; background: white; transition: transform .2s; }
+.kart:hover { transform: translateY(-6px); }
+.acig, .teklif { background: #F1EFFA; }
+.teklif { border-left-color: #E8604C; }
+.nisan, .yuxari { background: #E8604C; }
+footer { background: #1E1A3C; }
